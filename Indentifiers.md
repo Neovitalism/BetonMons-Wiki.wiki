@@ -5,7 +5,7 @@ Spec identifiers are the most powerful of the Identifier types, able to specify 
 | Spec | Values | Description |
 |-|-|-|
 | `AB:` | [abilityName] | Checks if the Pokémon has an ability by this name. Using more than one of this spec acts as "OR". |
-| `Boss:` | [bossName], "any" | Checks if the Pokémon is a boss of the specified type. Using more than one of this spec acts as "OR". Only usable in "[killpokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=killpokemon,e%7B1%7D/%7B2%7D%27)" and "[takepicture]()" objectives. "Any" will simply check if the Pokémon is a boss. |
+| `Boss:` | [bossName], "any" | Checks if the Pokémon is a boss of the specified type. Using more than one of this spec acts as "OR". Only usable in "[killpokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=killpokemon,e%7B1%7D/%7B2%7D%27)" and "[takepicture](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=takepicture,Spec%20Identifier%5D%22)" objectives. "Any" will simply check if the Pokémon is a boss. |
 | `Form:` | [formName] | Checks if the Pokémon is the given form. Using more than one of this spec acts as "OR". |
 | `Gen:` | [generationNumber] | Checks if the Pokémon is from the given generation. Ignores forms. Using more than one of this spec acts as "OR". |
 | `Gender:` | "Male", "Female", "Genderless" | Checks if the Pokémon is the given gender. Only pays attention to the last gender entry, only one is allowed. |
@@ -14,9 +14,9 @@ Spec identifiers are the most powerful of the Identifier types, able to specify 
 | `Legendary:Only` | | Checks if the Pokémon is Legendary only. |
 | `Mythical` | | Checks if the Pokémon is Mythical. |
 | `Nature:` | [natureName] | Checks if the Pokémon has the specified nature. Using more than one of this spec acts as "OR". |
-| `OT:` | "True", "False" | True checks if the player is the Pokémon's original trainer. False checks if the player isn't the Pokémon's original trainer. Only usable in "[breedpokemon]()", "[evolvefrompokemon]()", "[evolvetopokemon]()", "[hatchpokemon]()", and "[levelpokemon]()" objectives, alongside the "[haspokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Conditions#:~:text=haspokemon,Spec%20Identifier%5D%22)" condition. |
+| `OT:` | "True", "False" | True checks if the player is the Pokémon's original trainer. False checks if the player isn't the Pokémon's original trainer. Only usable in "[breedpokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=breedpokemon,e%7B1%7D/%7B2%7D%27)", "[evolvefrompokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=evolvefrom,e%7B1%7D/%7B2%7D%27)", "[evolvetopokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=evolveto,e%7B1%7D/%7B2%7D%27)", "[hatchpokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=hatchpokemon,e%7B1%7D/%7B2%7D%27)", and "[levelpokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=levelpokemon,e%7B1%7D/%7B2%7D%27)" objectives, alongside the "[haspokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Conditions#:~:text=haspokemon,Spec%20Identifier%5D%22)" condition. |
 | `Palette:` | [paletteName] | Checks if the Pokémon has the specified palette. Using more than one of this spec acts as "OR". |
-| `Parent` | | Checks the parents instead of the offspring for the "[breedpokemon]()" objective. |
+| `Parent` | | Checks the parents instead of the offspring for the "[breedpokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=breedpokemon,e%7B1%7D/%7B2%7D%27)" objective. |
 | `PKRS` | | Checks if the Pokémon has pokerus. |
 | `P:` | [pokemonName] | Checks if the Pokémon is of the specified species. Using more than one of this spec acts as "OR". |
 | `Shiny` | | Checks if the Pokémon is shiny. |
@@ -43,4 +43,4 @@ Item-Identifiers:
       PokeballID: "ultra_ball"
     # CustomModelData: 0
 ```
-The only tags these identifiers allow are Material, NBT, and CustomModelData, as Item Identifiers are only used in the "[craftnbt]()" objective. This example is looking for an Ultra Ball to be crafted, and is used like so: "craftnbt ExampleItem 1".
+The only tags these identifiers allow are Material, NBT, and CustomModelData, as Item Identifiers are only used in the "[craftnbt](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=craftnbt,e%7B1%7D/%7B2%7D%27)" objective. This example is looking for an Ultra Ball to be crafted, and is used like so: "craftnbt ExampleItem 1".
