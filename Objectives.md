@@ -1,26 +1,26 @@
-Objectives are the most complicated out of the additions, but there's also the most of them. "[ ]" means the argument is non-optional. "<>" means that the argument is optional. All objectives that include the optional "\<notify:#>" must be added to BetonQuest's messages.yml under the language in use for notify to function. Every objective that uses notify will need a key added to the messages.yml. A copy of all notify keys together will be at the bottom of this page for quick copying. For all notify keys that have "{3}", that's better explained on the config.yml page [here](). Otherwise, "{1}" will always be the player's progress out of "{2}", what you defined [amount] to be.
+Objectives are the most complicated out of the additions, but there's also the most of them. "[ ]" means the argument is non-optional. "<>" means that the argument is optional. All objectives that include the optional "\<notify:#>" must be added to BetonQuest's messages.yml under the language in use for notify to function. Every objective that uses notify will need a key added to the messages.yml. A copy of all notify keys together with some defaults will be at the bottom of this page for quick copying. For all notify keys that have "{3}", that's better explained on the config.yml page [here](). Otherwise, "{1}" will always be the player's progress out of "{2}", what you defined [amount] to be.
 
 ## Pixelmon Integration
 | Objective Name | Description | Format | Notify Key |
 |-|-|-|-|
-| `breedpokemon` | | "breedpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `breedpokemon` |  | "breedpokemon [Spec Identifier] [amount] \<notify:#>" | |
 | `buyfromshopkeeper` | | "buyfromshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
-| `catchpokemon` | | "" | |
+| `catchpokemon` | | "catchpokemon [Spec Identifier] [amount] \<notify:#>" | |
 | `choosestarter` | | "choosestarter" | |
 | `craftnbt` | | "craftnbt [Item Identifier Key] [amount] \<notify:#>" | |
 | `defeattrainers` | | "defeattrainers [amount] \<includeExtras> \<notify:#>" | |
-| `evolvefrom` | | "" | |
-| `evolveto` | | "" | |
+| `evolvefrom` | | "evolvefrom [Spec Identifier] [amount] \<notify:#>" | |
+| `evolveto` | | "evolveto [Spec Identifier] [amount] \<notify:#>" | |
 | `gainexp` | | "gainexp [Spec Identifier] [amount] \<notify:#>" | |
-| `hatchpokemon` | | "" | |
-| `killpokemon` | | "" | |
-| `levelpokemon` | | "" | |
-| `pickapricorn` | | "" | |
-| `pickberry` | | "" | |
+| `hatchpokemon` | | "hatchpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `killpokemon` | | "killpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `levelpokemon` | | "levelpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `pickapricorn` | | "pickapricorn [Apricorn Identifier] [amount] \<notify:#>" | |
+| `pickberry` | | "pickberry [Berry Identifier] [amount] \<notify:#>" | |
 | `selltoshopkeeper` | | "selltoshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
 | `takepicture` | | "takepicture [Spec Identifier]" | |
-| `trainerdefeat` | | "" | |
-| `trainerloss` | | "" | |
+| `trainerdefeat` | | "trainerdefeat [UUID]" | |
+| `trainerloss` | | "trainerloss [UUID]" | |
 
 ## NeoExtras Integration
 BetonMons adds 2 extra objectives if you have NeoExtras installed, to use with virtual trainers.
