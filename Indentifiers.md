@@ -14,7 +14,7 @@ Spec identifiers are the most powerful of the Identifier types, able to specify 
 | `Legendary:Only` | | Checks if the Pokémon is Legendary only. |
 | `Mythical` | | Checks if the Pokémon is Mythical. |
 | `Nature:` | [natureName] | Checks if the Pokémon has the specified nature. Using more than one of this spec acts as "OR". |
-| `OT:` | "True", "False" | True checks if the player is the Pokémon's original trainer. False checks if the player isn't the Pokémon's original trainer. Only usable in "[breedpokemon]()", "[evolvefrompokemon]()", "[evolvetopokemon]()", "[hatchpokemon]()", and "[levelpokemon]()" objectives, alongside the "[haspokemon]()" condition. |
+| `OT:` | "True", "False" | True checks if the player is the Pokémon's original trainer. False checks if the player isn't the Pokémon's original trainer. Only usable in "[breedpokemon]()", "[evolvefrompokemon]()", "[evolvetopokemon]()", "[hatchpokemon]()", and "[levelpokemon]()" objectives, alongside the "[haspokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Conditions#:~:text=haspokemon,Spec%20Identifier%5D%22)" condition. |
 | `Palette:` | [paletteName] | Checks if the Pokémon has the specified palette. Using more than one of this spec acts as "OR". |
 | `Parent` | | Checks the parents instead of the offspring for the "[breedpokemon]()" objective. |
 | `PKRS` | | Checks if the Pokémon has pokerus. |
