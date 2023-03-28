@@ -23,8 +23,11 @@ Objectives are the most complicated out of the additions, but there's also the m
 | `trainerloss` | | "" | |
 
 ## NeoExtras Integration
-| `breedpokemon` | | "" | |
-| `buyfromshopkeeper` | | "" | |
+BetonMons adds 2 extra objectives if you have NeoExtras installed, to use with virtual trainers.
+| Objective Name | Description | Format | Notify |
+|-|-|-|-|
+| `extrastrainerdefeat` | | "" | |
+| `extrastrainerloss` | | "" | |
 
 **All notify additions to add to messages.yml:**
 ```yaml
