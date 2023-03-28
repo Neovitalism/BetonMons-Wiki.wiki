@@ -5,7 +5,7 @@ Spec identifiers are the most powerful of the Identifier types, able to specify 
 | Spec | Values | Description |
 |-|-|-|
 | `AB:` | [abilityName] | Checks if the Pokémon has an ability by this name. Using more than one acts as "OR". |
-| `Boss:` | [bossID], "any" | Checks if the Pokémon is a boss of the specified type. Using more than one acts as "OR". Only usable in "[killpokemon]()" and "[takepicture]()" objectives. "Any" will simply check if the Pokémon is a boss. |
+| `Boss:` | [bossName], "any" | Checks if the Pokémon is a boss of the specified type. Using more than one acts as "OR". Only usable in "[killpokemon]()" and "[takepicture]()" objectives. "Any" will simply check if the Pokémon is a boss. |
 | `Form:` | [formName] | Checks if the Pokémon is the given form. Using more than one acts as "OR". |
 | `Gen:` | [generationNumber] | Checks if the Pokémon is from the given generation. Ignores forms. Using more than one acts as "OR". |
 | `Gender:` | "Male", "Female", "Genderless" | Checks if the Pokémon is the given gender. Only pays attention to the last gender entry, only one is allowed. |
