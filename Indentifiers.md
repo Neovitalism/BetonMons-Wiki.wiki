@@ -1,0 +1,1 @@
+Identifiers are used to finely tune what the additions can do. There are currently 3 types of Identifiers, "Spec", "Berry", and "Apricorn". All of which more information can be found on below.
