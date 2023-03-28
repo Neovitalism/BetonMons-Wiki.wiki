@@ -3,8 +3,8 @@ Objectives are the most complicated out of the additions, but there's also the m
 ## Pixelmon Integration
 | Objective Name | Description | Format | Notify Key |
 |-|-|-|-|
-| `breedpokemon` |  | "breedpokemon [Spec Identifier] [amount] \<notify:#>" | |
-| `buyfromshopkeeper` | | "buyfromshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
+| `breedpokemon` | This objective is passed when [amount] of eggs matching the Spec Identifier are collected. | "breedpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `buyfromshopkeeper` | This objective is passed when the player purchases [amount] of items by the name specified from a shopkeeper. | "buyfromshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
 | `catchpokemon` | | "catchpokemon [Spec Identifier] [amount] \<notify:#>" | |
 | `choosestarter` | | "choosestarter" | |
 | `craftnbt` | | "craftnbt [Item Identifier Key] [amount] \<notify:#>" | |
