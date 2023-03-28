@@ -13,8 +13,10 @@ Spec identifiers are the most powerful of the Identifier types, able to specify 
 | `Legendary` | | Checks if the Pokémon is Legendary or Mythical. |
 | `Legendary:Only` | | Checks if the Pokémon is Legendary only. |
 | `Mythical` | | Checks if the Pokémon is Mythical. |
+| `Nature:` | [natureName] | Checks if the Pokémon has the specified nature. |
 | `OT:` | "True", "False" | True checks if the player is the Pokémon's original trainer. False checks if the player isn't the Pokémon's original trainer. Only usable in "[breedpokemon]()", "[evolvefrompokemon]()", "[evolvetopokemon]()", "[hatchpokemon]()", and "[levelpokemon]()" objectives, alongside the "[haspokemon]()" condition. |
 | `Palette:` | [paletteName] | Checks if the Pokémon has the specified palette. Using more than one acts as "OR". |
+| `Parent` | | Checks the parents instead of the offspring for the "[breedpokemon]()" objective. |
 | `PKRS` | | Checks if the Pokémon has pokerus. |
 | `P:` | [pokemonName] | Checks if the Pokémon is of the specified species. Using more than one acts as "OR". |
 | `Shiny` | | Checks if the Pokémon is shiny. |
