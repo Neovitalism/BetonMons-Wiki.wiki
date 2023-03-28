@@ -25,7 +25,7 @@ Objectives are the most complicated out of the additions, but there's also the m
 ## NeoExtras Integration
 BetonMons adds 2 extra objectives if you have NeoExtras installed, to use with virtual trainers.
 | Objective Name | Description | Format |
-|-|-|-|-|
+|-|-|-|
 | `extrastrainerdefeat` | | "extrastrainerdefeat [Trainer File Name(without ".yml")]" |
 | `extrastrainerloss` | | "extrastrainerloss [Trainer File Name(without ".yml"]" |
 
