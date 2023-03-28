@@ -34,7 +34,7 @@ Apricorn identifiers are the different colours of Apricorns (not case-sensitive)
 Berry identifiers are simply the name of any berry, not case-sensitive, like "Sitrus", "aguav", or "oRaN". You can specify multiple berries by adding a comma between each, like so: "sitrus,aguav,oran". You can simply put "any" to specify any berry. 
 
 # Item Identifiers
-Item identifiers aren't quite like the other 3 identifiers. Instead of being defined in a single string, Item Identifiers are configured in BetonMons' config.yml and the key is used to reference to the item. The default generated config includes this example:
+Item identifiers aren't quite like the other 3 identifiers. Instead of being defined in a single string, Item Identifiers are configured in BetonMons' config.yml and the key is used to reference to the item. The default config includes this example:
 ```yaml
 Item-Identifiers:
   ExampleItem:
