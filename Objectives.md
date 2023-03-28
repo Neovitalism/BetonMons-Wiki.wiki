@@ -7,7 +7,7 @@ Objectives are the most complicated out of the additions, but there's also the m
 | `buyfromshopkeeper` | This objective is passed when the player purchases [amount] of items by the name specified from a shopkeeper. | "buyfromshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
 | `catchpokemon` | This objective is passed when the player catches [amount] of Pokémon matching the Spec Identifier. | "catchpokemon [Spec Identifier] [amount] \<notify:#>" | |
 | `choosestarter` | This objective is passed when the player chooses a starter. | "choosestarter" | |
-| `craftnbt` | This objective is passed when the player crafts [amount] of items matching the Item Identifier. | "craftnbt [[Item Identifier]() Key] [amount] \<notify:#>" | |
+| `craftnbt` | This objective is passed when the player crafts [amount] of items matching the Item Identifier. | "craftnbt [[Item Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#item-identifiers) Key] [amount] \<notify:#>" | |
 | `defeattrainers` | This objective is passed when the player defeats [amount] of trainers. If you own NeoExtras, you can optionally include NeoExtras trainers by adding "includeExtras" to the objective. | "defeattrainers [amount] \<includeExtras> \<notify:#>" | |
 | `evolvefrom` | This objective is passed when the player evolves Pokémon matching the Spec Identifier [amount] times. | "evolvefrom [Spec Identifier] [amount] \<notify:#>" | |
 | `evolveto` | This objective is passed when the player evolves Pokémon into Pokémon matching the Spec Identifier [amount] times. | "evolveto [Spec Identifier] [amount] \<notify:#>" | |
