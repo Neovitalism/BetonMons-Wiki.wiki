@@ -1,4 +1,4 @@
-| Condition Name | a | a |
-| a | b | c |
-| | | |
+| Condition Name | Description | Format |
+| - | - | - |
+| 'haspokemon' | | |
 | | | |
