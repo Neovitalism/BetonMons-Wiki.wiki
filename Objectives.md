@@ -1,8 +1,30 @@
-Objectives are the most complicated out of the additions, but there's also the most of them. [] means the argument is non-optional. <> means that the argument is optional. All objectives that include the optional "<notify:#>" must be added to BetonQuest's messages.yml under the language in use for notify to function. Every objective that uses notify will be explained what's getting added to the messages.yml, along with a copy of them all together at the bottom of this page for quick copying.
+Objectives are the most complicated out of the additions, but there's also the most of them. [] means the argument is non-optional. <> means that the argument is optional. All objectives that include the optional "<notify:#>" must be added to BetonQuest's messages.yml under the language in use for notify to function. Every objective that uses notify will be explained what's getting added to the messages.yml, along with a copy of them all together at the bottom of this page for quick copying. For all notify keys that have {3}, that's better explained on the config.yml page [here]().
 
+## Pixelmon Integration
 | Objective Name | Description | Format | Notify |
 |-|-|-|-|
+| `breedpokemon` | | "" | |
+| `buyfromshopkeeper` | | "" | |
+| `catchpokemon` | | "" | |
+| `choosestarter` | | "" | |
+| `craftnbt` | | "" | |
+| `defeattrainers` | | "" | |
+| `evolvefrom` | | "" | |
+| `evolveto` | | "" | |
+| `gainexp` | | "" | |
+| `hatchpokemon` | | "" | |
+| `killpokemon` | | "" | |
+| `levelpokemon` | | "" | |
+| `pickapricorn` | | "" | |
+| `pickberry` | | "" | |
+| `selltoshopkeeper` | | "" | |
+| `takepicture` | | "" | |
+| `trainerdefeat` | | "" | |
+| `trainerloss` | | "" | |
 
+## NeoExtras Integration
+| `breedpokemon` | | "" | |
+| `buyfromshopkeeper` | | "" | |
 
 **All notify additions to add to messages.yml:**
 ```yaml
