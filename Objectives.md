@@ -3,22 +3,22 @@ Objectives are the most complicated out of the additions, but there's also the m
 ## Pixelmon Integration
 | Objective Name | Description | Format | Notify Key |
 |-|-|-|-|
-| `breedpokemon` | This objective is passed when [amount] of eggs matching the Spec Identifier are collected. | "breedpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `breedpokemon` | This objective is passed when [amount] of eggs matching the Spec Identifier are collected. | "breedpokemon [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)] [amount] \<notify:#>" | |
 | `buyfromshopkeeper` | This objective is passed when the player purchases [amount] of items by the name specified from a shopkeeper. | "buyfromshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
-| `catchpokemon` | This objective is passed when the player catches [amount] of Pokémon matching the Spec Identifier. | "catchpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `catchpokemon` | This objective is passed when the player catches [amount] of Pokémon matching the Spec Identifier. | "catchpokemon [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)] [amount] \<notify:#>" | |
 | `choosestarter` | This objective is passed when the player chooses a starter. | "choosestarter" | |
 | `craftnbt` | This objective is passed when the player crafts [amount] of items matching the Item Identifier. | "craftnbt [[Item Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#item-identifiers) Key] [amount] \<notify:#>" | |
 | `defeattrainers` | This objective is passed when the player defeats [amount] of trainers. If you own NeoExtras, you can optionally include NeoExtras trainers by adding "includeExtras" to the objective. | "defeattrainers [amount] \<includeExtras> \<notify:#>" | |
-| `evolvefrom` | This objective is passed when the player evolves Pokémon matching the Spec Identifier [amount] times. | "evolvefrom [Spec Identifier] [amount] \<notify:#>" | |
-| `evolveto` | This objective is passed when the player evolves Pokémon into Pokémon matching the Spec Identifier [amount] times. | "evolveto [Spec Identifier] [amount] \<notify:#>" | |
-| `gainexp` | This objective is passed when the player gains [amount] experience on a Pokémon matching the Spec Identifier. | "gainexp [Spec Identifier] [amount] \<notify:#>" | |
-| `hatchpokemon` | This objective is passed when the player hatches [amount] Pokémon matching the Spec Identifier. | "hatchpokemon [Spec Identifier] [amount] \<notify:#>" | |
-| `killpokemon` | This objective is passed when the player defeats [amount] Pokémon matching the Spec Identifier.| "killpokemon [Spec Identifier] [amount] \<notify:#>" | |
-| `levelpokemon` | This objective is passed when the player levels Pokémon matching the Spec Identifier [amount] times. | "levelpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `evolvefrom` | This objective is passed when the player evolves Pokémon matching the Spec Identifier [amount] times. | "evolvefrom [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)] [amount] \<notify:#>" | |
+| `evolveto` | This objective is passed when the player evolves Pokémon into Pokémon matching the Spec Identifier [amount] times. | "evolveto [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)] [amount] \<notify:#>" | |
+| `gainexp` | This objective is passed when the player gains [amount] experience on a Pokémon matching the Spec Identifier. | "gainexp [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)] [amount] \<notify:#>" | |
+| `hatchpokemon` | This objective is passed when the player hatches [amount] Pokémon matching the Spec Identifier. | "hatchpokemon [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)] [amount] \<notify:#>" | |
+| `killpokemon` | This objective is passed when the player defeats [amount] Pokémon matching the Spec Identifier.| "killpokemon [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)] [amount] \<notify:#>" | |
+| `levelpokemon` | This objective is passed when the player levels Pokémon matching the Spec Identifier [amount] times. | "levelpokemon [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)] [amount] \<notify:#>" | |
 | `pickapricorn` | This objective is passed when the player picks [amount] Apricorns specified by the Apricorn Identifier. | "pickapricorn [Apricorn Identifier] [amount] \<notify:#>" | |
 | `pickberry` | This objective is passed when the player picks [amount] Berries specified by the Berry Identifier. | "pickberry [Berry Identifier] [amount] \<notify:#>" | |
 | `selltoshopkeeper` | This objective is passed when the player sells [amount] of items by the name specified to a shopkeeper. | "selltoshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
-| `takepicture` | This objective is passed when the player takes a picture of a Pokémon matching the Spec Identifier. | "takepicture [Spec Identifier]" | |
+| `takepicture` | This objective is passed when the player takes a picture of a Pokémon matching the Spec Identifier. | "takepicture [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)]" | |
 | `trainerdefeat` | This objective is passed when the player defeats the trainer with the UUID specified. | "trainerdefeat [UUID]" | |
 | `trainerloss` | This objective is passed when the player loses to the trainer with the UUID specified. | "trainerloss [UUID]" | |
 
