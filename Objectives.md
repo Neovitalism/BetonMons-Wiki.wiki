@@ -5,29 +5,29 @@ Objectives are the most complicated out of the additions, but there's also the m
 |-|-|-|-|
 | `breedpokemon` | This objective is passed when [amount] of eggs matching the Spec Identifier are collected. | "breedpokemon [Spec Identifier] [amount] \<notify:#>" | |
 | `buyfromshopkeeper` | This objective is passed when the player purchases [amount] of items by the name specified from a shopkeeper. | "buyfromshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
-| `catchpokemon` | | "catchpokemon [Spec Identifier] [amount] \<notify:#>" | |
-| `choosestarter` | | "choosestarter" | |
-| `craftnbt` | | "craftnbt [Item Identifier Key] [amount] \<notify:#>" | |
-| `defeattrainers` | | "defeattrainers [amount] \<includeExtras> \<notify:#>" | |
-| `evolvefrom` | | "evolvefrom [Spec Identifier] [amount] \<notify:#>" | |
-| `evolveto` | | "evolveto [Spec Identifier] [amount] \<notify:#>" | |
-| `gainexp` | | "gainexp [Spec Identifier] [amount] \<notify:#>" | |
-| `hatchpokemon` | | "hatchpokemon [Spec Identifier] [amount] \<notify:#>" | |
-| `killpokemon` | | "killpokemon [Spec Identifier] [amount] \<notify:#>" | |
-| `levelpokemon` | | "levelpokemon [Spec Identifier] [amount] \<notify:#>" | |
-| `pickapricorn` | | "pickapricorn [Apricorn Identifier] [amount] \<notify:#>" | |
-| `pickberry` | | "pickberry [Berry Identifier] [amount] \<notify:#>" | |
-| `selltoshopkeeper` | | "selltoshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
-| `takepicture` | | "takepicture [Spec Identifier]" | |
-| `trainerdefeat` | | "trainerdefeat [UUID]" | |
-| `trainerloss` | | "trainerloss [UUID]" | |
+| `catchpokemon` | This objective is passed when the player catches [amount] of Pokémon matching the Spec Identifier. | "catchpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `choosestarter` | This objective is passed when the player chooses a starter. | "choosestarter" | |
+| `craftnbt` | This objective is passed when the player crafts [amount] of items matching the Item Identifier. | "craftnbt [[Item Identifier]() Key] [amount] \<notify:#>" | |
+| `defeattrainers` | This objective is passed when the player defeats [amount] of trainers. If you own NeoExtras, you can optionally include NeoExtras trainers by adding "includeExtras" to the objective. | "defeattrainers [amount] \<includeExtras> \<notify:#>" | |
+| `evolvefrom` | This objective is passed when the player evolves Pokémon matching the Spec Identifier [amount] times. | "evolvefrom [Spec Identifier] [amount] \<notify:#>" | |
+| `evolveto` | This objective is passed when the player evolves Pokémon into Pokémon matching the Spec Identifier [amount] times. | "evolveto [Spec Identifier] [amount] \<notify:#>" | |
+| `gainexp` | This objective is passed when the player gains [amount] experience on a Pokémon matching the Spec Identifier. | "gainexp [Spec Identifier] [amount] \<notify:#>" | |
+| `hatchpokemon` | This objective is passed when the player hatches [amount] Pokémon matching the Spec Identifier. | "hatchpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `killpokemon` | This objective is passed when the player defeats [amount] Pokémon matching the Spec Identifier.| "killpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `levelpokemon` | This objective is passed when the player levels Pokémon matching the Spec Identifier [amount] times. | "levelpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `pickapricorn` | This objective is passed when the player picks [amount] Apricorns specified by the Apricorn Identifier. | "pickapricorn [Apricorn Identifier] [amount] \<notify:#>" | |
+| `pickberry` | This objective is passed when the player picks [amount] Berries specified by the Berry Identifier. | "pickberry [Berry Identifier] [amount] \<notify:#>" | |
+| `selltoshopkeeper` | This objective is passed when the player sells [amount] of items by the name specified to a shopkeeper. | "selltoshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
+| `takepicture` | This objective is passed when the player takes a picture of a Pokémon matching the Spec Identifier. | "takepicture [Spec Identifier]" | |
+| `trainerdefeat` | This objective is passed when the player defeats the trainer with the UUID specified. | "trainerdefeat [UUID]" | |
+| `trainerloss` | This objective is passed when the player loses to the trainer with the UUID specified. | "trainerloss [UUID]" | |
 
 ## NeoExtras Integration
 BetonMons adds 2 extra objectives if you have NeoExtras installed, to use with virtual trainers.
 | Objective Name | Description | Format |
 |-|-|-|
-| `extrastrainerdefeat` | | "extrastrainerdefeat [Trainer File Name(without ".yml")]" |
-| `extrastrainerloss` | | "extrastrainerloss [Trainer File Name(without ".yml"]" |
+| `extrastrainerdefeat` | This objective is passed when the player defeats the virtual trainer specified. | "extrastrainerdefeat [Trainer File Name(without ".yml")]" |
+| `extrastrainerloss` | This objective is passed when the player loses to the virtual trainer specified. | "extrastrainerloss [Trainer File Name(without ".yml"]" |
 
 **All notify additions to add to messages.yml:**
 ```yaml
