@@ -3,21 +3,21 @@ Objectives are the most complicated out of the additions, but there's also the m
 ## Pixelmon Integration
 | Objective Name | Description | Format | Notify Key |
 |-|-|-|-|
-| `breedpokemon` | | "breedpokemon [Spec Identifier] [amount] <notify:#>" | |
-| `buyfromshopkeeper` | | "buyfromshopkeeper [Item Name (use -- for a space)] [amount] <notify:#>" | |
+| `breedpokemon` | | "breedpokemon [Spec Identifier] [amount] \<notify:#>" | |
+| `buyfromshopkeeper` | | "buyfromshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
 | `catchpokemon` | | "" | |
 | `choosestarter` | | "choosestarter" | |
-| `craftnbt` | | "craftnbt [Item Identifier Key] [amount] <notify:#>" | |
-| `defeattrainers` | | "defeattrainers [amount] <includeExtras> <notify:#>" | |
+| `craftnbt` | | "craftnbt [Item Identifier Key] [amount] \<notify:#>" | |
+| `defeattrainers` | | "defeattrainers [amount] \<includeExtras> \<notify:#>" | |
 | `evolvefrom` | | "" | |
 | `evolveto` | | "" | |
-| `gainexp` | | "gainexp [Spec Identifier] [amount] <notify:#>" | |
+| `gainexp` | | "gainexp [Spec Identifier] [amount] \<notify:#>" | |
 | `hatchpokemon` | | "" | |
 | `killpokemon` | | "" | |
 | `levelpokemon` | | "" | |
 | `pickapricorn` | | "" | |
 | `pickberry` | | "" | |
-| `selltoshopkeeper` | | "selltoshopkeeper [Item Name (use -- for a space)] [amount] <notify:#>" | |
+| `selltoshopkeeper` | | "selltoshopkeeper [Item Name (use -- for a space)] [amount] \<notify:#>" | |
 | `takepicture` | | "takepicture [Spec Identifier]" | |
 | `trainerdefeat` | | "" | |
 | `trainerloss` | | "" | |
