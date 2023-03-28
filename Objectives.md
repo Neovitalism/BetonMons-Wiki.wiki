@@ -1,33 +1,33 @@
-Objectives are the most complicated out of the additions, but there's also the most of them. [] means the argument is non-optional. <> means that the argument is optional. All objectives that include the optional "<notify:#>" must be added to BetonQuest's messages.yml under the language in use for notify to function. Every objective that uses notify will be explained what's getting added to the messages.yml, along with a copy of them all together at the bottom of this page for quick copying. For all notify keys that have {3}, that's better explained on the config.yml page [here]().
+Objectives are the most complicated out of the additions, but there's also the most of them. [] means the argument is non-optional. <> means that the argument is optional. All objectives that include the optional "<notify:#>" must be added to BetonQuest's messages.yml under the language in use for notify to function. Every objective that uses notify will need a key added to the messages.yml. A copy of all notify keys together will be at the bottom of this page for quick copying. For all notify keys that have "{3}", that's better explained on the config.yml page [here](). Otherwise, "{1}" will always be the player's progress out of "{2}", what you defined [amount] to be.
 
 ## Pixelmon Integration
-| Objective Name | Description | Format | Notify |
+| Objective Name | Description | Format | Notify Key |
 |-|-|-|-|
-| `breedpokemon` | | "" | |
-| `buyfromshopkeeper` | | "" | |
+| `breedpokemon` | | "breedpokemon [Spec Identifier] [amount] <notify:#>" | |
+| `buyfromshopkeeper` | | "buyfromshopkeeper [Item Name (use -- for a space)] [amount] <notify:#>" | |
 | `catchpokemon` | | "" | |
-| `choosestarter` | | "" | |
-| `craftnbt` | | "" | |
-| `defeattrainers` | | "" | |
+| `choosestarter` | | "choosestarter" | |
+| `craftnbt` | | "craftnbt [Item Identifier Key] [amount] <notify:#>" | |
+| `defeattrainers` | | "defeattrainers [amount] <includeExtras> <notify:#>" | |
 | `evolvefrom` | | "" | |
 | `evolveto` | | "" | |
-| `gainexp` | | "" | |
+| `gainexp` | | "gainexp [Spec Identifier] [amount] <notify:#>" | |
 | `hatchpokemon` | | "" | |
 | `killpokemon` | | "" | |
 | `levelpokemon` | | "" | |
 | `pickapricorn` | | "" | |
 | `pickberry` | | "" | |
-| `selltoshopkeeper` | | "" | |
-| `takepicture` | | "" | |
+| `selltoshopkeeper` | | "selltoshopkeeper [Item Name (use -- for a space)] [amount] <notify:#>" | |
+| `takepicture` | | "takepicture [Spec Identifier]" | |
 | `trainerdefeat` | | "" | |
 | `trainerloss` | | "" | |
 
 ## NeoExtras Integration
 BetonMons adds 2 extra objectives if you have NeoExtras installed, to use with virtual trainers.
-| Objective Name | Description | Format | Notify |
+| Objective Name | Description | Format |
 |-|-|-|-|
-| `extrastrainerdefeat` | | "" | |
-| `extrastrainerloss` | | "" | |
+| `extrastrainerdefeat` | | "extrastrainerdefeat [Trainer File Name(without ".yml")]" |
+| `extrastrainerloss` | | "extrastrainerloss [Trainer File Name(without ".yml"]" |
 
 **All notify additions to add to messages.yml:**
 ```yaml
