@@ -2,7 +2,7 @@
 Here's the breakdown of the default config:
 ```yaml
 BetonQuest:
-# This section is used to parse the keys labeled {3}. These will take the quest objective names and translate them into the text you input.
+# This section is used to parse the notify keys labeled {3}. These will take the quest objective names and translate them into the text you input.
 # If undefined, it'll return the quest objective name. Please do not put periods in your objective names.
   Defeat10Rattatas: "Rattata" # Would end up "Rattata Defeated: {1}/{2}"
 Item-Identifiers:
