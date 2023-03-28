@@ -1,7 +1,7 @@
 Identifiers are used to finely tune what the additions can do. There are currently 4 types of Identifiers, "Spec", "Apricorn", "Berry", and "Item". All of which more information can be found on below.
 
 # Spec Identifiers
-Spec identifiers are the most powerful of the Identifier types, able to specify any Pokémon down to the T. Spec identifier tags are not case-sensitive. Some specs have special rules, and some can only be used in certain additions. Multiple spec identifiers may be specified at once by separating them with a comma, like "p=ponyta,p=rapidash,shiny" will check if the Pokémon is a shiny Ponyta or Rapidash. All spec identifiers are found in the chart below. Remove all spaces from any entries.
+Spec identifiers are the most powerful of the Identifier types, able to specify any Pokémon down to the T. Spec identifier tags are not case-sensitive. Some specs have special rules, and some can only be used in certain additions, specified in their descriptions if applicable. Multiple spec identifiers may be specified at once by separating them with a comma, like "p=ponyta,p=rapidash,shiny" will check if the Pokémon is a shiny Ponyta or Rapidash. All spec identifiers are found in the chart below. Remove all spaces from any entries. To solely check for any Pokémon, use "type:any", otherwise if no species is specified it will automatically check any Pokémon.
 | Spec | Values | Description |
 |-|-|-|
 | `AB:` | [abilityName] | Checks if the Pokémon has an ability by this name. Using more than one acts as "OR". |
@@ -14,6 +14,16 @@ Spec identifiers are the most powerful of the Identifier types, able to specify 
 | `Legendary:Only` | | Checks if the Pokémon is Legendary only. |
 | `Mythical` | | Checks if the Pokémon is Mythical. |
 | `OT:` | "True", "False" | True checks if the player is the Pokémon's original trainer. False checks if the player isn't the Pokémon's original trainer. Only usable in "[breedpokemon]()", "[evolvefrompokemon]()", "[evolvetopokemon]()", "[hatchpokemon]()", and "[levelpokemon]()" objectives, alongside the "[haspokemon]()" condition. |
+| `Palette:` | [paletteName] | Checks if the Pokémon has the specified palette. Using more than one acts as "OR". |
+| `PKRS` | | Checks if the Pokémon has pokerus. |
+| `P:` | [pokemonName] | Checks if the Pokémon is of the specified species. Using more than one acts as "OR". |
+| `Shiny` | | Checks if the Pokémon is shiny. |
+| `Status:` | "Burned", "Frozen", "Asleep", "Poisoned", "Paralyzed" | Checks if the Pokémon has the given status effect. Using more than one acts as "OR". |
+| `Type:` | [typeName] | Checks if the Pokémon has the given type. Using more than one acts as "OR". |
+| `UltraBeast` | | Checks if the Pokémon is an Ultra Beast. |
+| `Unbreedable` | | Checks if the Pokémon is unbreedable. |
+| `Uncatchable` | | Checks if the Pokémon is uncatchable. |
+| `Untradeable` | | Checks if the Pokémon is untradeable. |
 
 # Apricorn Identifiers
 Apricorn identifiers are the different colours of Apricorns (not case-sensitive), that's it. All options are "Red", "Yellow", "Blue", "Green", "Pink", "White", "Black", and "Any". You can specify multiple apricorns by adding a comma between each, like so: "red,blue,green,yellow".
