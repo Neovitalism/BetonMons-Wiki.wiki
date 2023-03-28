@@ -4,7 +4,7 @@ Objectives are the most complicated out of the additions, but there's also the m
 ### All notify additions to add to messages.yml:
 ```yaml
   breed_pokemon: '&6{3} bred: &e{1}/{2}'
-  buy_from_shopkeeper: '&6{3} purchased: &e{1}/{2}
+  buy_from_shopkeeper: '&6{3} purchased: &e{1}/{2}'
   catch_pokemon: '&6{3} caught: &e{1}/{2}'
   craft_nbt: '&6{3} crafted: &e{1}/{2}'
   defeat_trainers: '&6Trainers defeated: &e{1}/{2}'
