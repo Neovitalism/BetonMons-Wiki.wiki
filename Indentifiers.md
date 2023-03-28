@@ -43,4 +43,4 @@ Item-Identifiers:
       PokeballID: "ultra_ball"
     # CustomModelData: 0
 ```
-The only 3 tags these identifiers allow are Material, NBT, and CustomModelData, as Item Identifiers are only used in the "[craftnbt]()" objective. This specific example is looking for an Ultra Ball to be crafted, and is used like so: "craftnbt ExampleItem 1".
+The only tags these identifiers allow are Material, NBT, and CustomModelData, as Item Identifiers are only used in the "[craftnbt]()" objective. This specific example is looking for an Ultra Ball to be crafted, and is used like so: "craftnbt ExampleItem 1".
