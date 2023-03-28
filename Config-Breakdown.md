@@ -6,7 +6,7 @@ BetonQuest:
 # If undefined, it'll return the quest objective name. Please do not put periods in your objective names.
   Defeat10Rattatas: "Rattata" # Would end up "Rattata Defeated: {1}/{2}"
 Item-Identifiers:
-# Item Identifiers are best explained here: 
+# Item Identifiers are best explained here: https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#item-identifiers
   ExampleItem:
     Material: "PIXELMON_POKE_BALL"
     NBT:
