@@ -1,3 +1,4 @@
+# Conditions
 | Condition Name | Description | Format |
 | - | - | - |
 | `hascaught` | Whether or not the player has caught the Pokémon specified, according to their pokédex. | "hascaught [Pokémon Name or Dex #]" |
