@@ -6,8 +6,8 @@ In this wiki I'll be going over everything BetonMons adds to BetonQuest. Navigat
 Most of this wiki requires some knowledge on BetonQuest.
 
 Supported versions:
-Arclight 1.16.5, BetonQuest 1.12.x  
-Arclight 1.20.1, BetonQuest 1.12.x  
-Arclight 1.20.1, BetonQuest 2.0.x  
-Mohist 1.20.1, BetonQuest 1.12.x  
-Mohist 1.20.1, BetonQuest 2.0.x  
+- Arclight 1.16.5, BetonQuest 1.12.x  
+- Arclight 1.20.1, BetonQuest 1.12.x  
+- Arclight 1.20.1, BetonQuest 2.0.x  
+- Mohist 1.20.1, BetonQuest 1.12.x  
+- Mohist 1.20.1, BetonQuest 2.0.x  
