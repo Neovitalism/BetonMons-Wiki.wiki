@@ -26,8 +26,8 @@ Objectives are the most complicated out of the additions, but there's also the m
 BetonMons adds 2 extra objectives if you have NeoExtras installed, to use with virtual trainers.
 | Objective Name | Description | Format |
 |-|-|-|
-| `extrastrainerdefeat` | This objective is passed when the player defeats the virtual trainer specified. | "extrastrainerdefeat [Trainer File Name(without ".yml")]" |
-| `extrastrainerloss` | This objective is passed when the player loses to the virtual trainer specified. | "extrastrainerloss [Trainer File Name(without ".yml"]" |
+| `extrastrainerdefeat` | This objective is passed when the player defeats the virtual trainer specified. | "extrastrainerdefeat [trainerID]" |
+| `extrastrainerloss` | This objective is passed when the player loses to the virtual trainer specified. | "extrastrainerloss [trainerID]" |
 
 **All notify additions to add to messages.yml:**
 ```yaml
