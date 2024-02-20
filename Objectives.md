@@ -29,6 +29,12 @@ BetonMons adds 2 extra objectives if you have NeoExtras installed, to use with v
 | `extrastrainerdefeat` | This objective is passed when the player defeats the virtual trainer specified. | "extrastrainerdefeat [trainerID]" |
 | `extrastrainerloss` | This objective is passed when the player loses to the virtual trainer specified. | "extrastrainerloss [trainerID]" |
 
+## OldSchoolBreeding Integration
+BetonMons adds an extra objective if you have OldSchoolBreeding installed.
+| Objective Name | Description | Format |
+|-|-|-|
+| `osbreed-pokemon` | This objective is passed when [amount] of eggs matching the Spec Identifier are created from OSB daycares. | "osbreedpokemon [[Spec Identifier](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Indentifiers#spec-identifiers)] [amount] \<notify:#>" | osbreed_pokemon: '&6{3} bred: &e{1}/{2}' |
+
 **All notify additions to add to messages.yml:**
 ```yaml
   breed_pokemon: '&6{3} bred: &e{1}/{2}'
