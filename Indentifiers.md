@@ -19,6 +19,7 @@ Spec identifiers are the most powerful of the Identifier types, able to specify 
 | `Parent` | | Checks the parents instead of the offspring for the "[breedpokemon](https://github.com/Neovitalism/BetonMons-Wiki/wiki/Objectives#:~:text=breedpokemon,e%7B1%7D/%7B2%7D%27)" objective. |
 | `PKRS` | | Checks if the Pokémon has pokerus. |
 | `P:` | [pokemonName] | Checks if the Pokémon is of the specified species. Using more than one of this spec acts as "OR". |
+| `Ribbon:` | [ribbonID] | Checks if the pokémon has a ribbon with the specified ID. Using more than one of this spec ats as "OR". |
 | `Shiny` | | Checks if the Pokémon is shiny. |
 | `Status:` | "Burned", "Frozen", "Asleep", "Poisoned", "Paralyzed" | Checks if the Pokémon has the given status effect. Using more than one of this spec acts as "OR". |
 | `Type:` | [typeName] | Checks if the Pokémon has the given type. Using more than one of this spec acts as "OR". |
